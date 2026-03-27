@@ -1,0 +1,235 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+.head {
+    text-align: center;
+    margin-top: 30px;
+    position: fixed;
+    left: 0px;
+    top: 0px;
+}
+
+.head h3 {
+      background-color: #ffe49c;
+    margin: 0px 600px 0px 600px;
+    font-size: larger;
+}
+
+.head img {
+    margin-top: 60px;
+    width: 270px;
+}
+
+.lang-1 {
+    margin-left: 450px;
+    margin-top: 120px;
+}
+
+.lang-1 b {
+    margin-left: 20px;
+}
+
+.lang-1 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+
+.lang-2 {
+    margin-left: 400px;
+    margin-top: 30px;
+}
+
+.lang-2 b {
+    margin-left: 20px;
+}
+
+.lang-2 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+
+.lang-3 {
+    margin-left: 390px;
+    margin-top: 30px;
+}
+
+.lang-3 b {
+    margin-left: 20px;
+}
+
+.lang-3 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+
+.lang-4 {
+    margin-left: 420px;
+    margin-top: 30px;
+}
+
+.lang-4 b {
+    margin-left: 20px;
+}
+
+.lang-4 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+
+.lang-5 {
+    margin-left: 500px;
+    margin-top: 30px;
+}
+
+.lang-5 b {
+    margin-left: 20px;
+}
+
+.lang-5 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.btn{
+margin-left: 600px;
+margin-right: 610px;
+margin-top: 40px;
+background-color: #ffe49c;
+
+}
+.btn button{
+    padding: 10px 40px;
+    background-color: #ffe49c;
+}
+.btn button:hover{
+    color: blue;
+    background-color: skyblue;
+
+}
+
+.btn button a{
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 700;
+    color: black;
+ 
+
+}
+.lang-6 {
+    margin-left:880px;
+    margin-top: -400px;
+
+}
+
+.lang-6 b {
+    margin-left: 20px;
+}
+
+.lang-6 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.lang-7 {
+    margin-left:950px;
+    margin-top: 30px;
+
+}
+
+.lang-7 b {
+    margin-left: 20px;
+}
+
+.lang-7 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.lang-8 {
+    margin-left:950px;
+    margin-top: 30px;
+
+}
+
+.lang-8 b {
+    margin-left: 20px;
+}
+
+.lang-8 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.lang-9 {
+    margin-left:950px;
+    margin-top: 30px;
+
+}
+
+.lang-9 b {
+    margin-left: 20px;
+}
+
+.lang-9 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.lang-10 {
+    margin-left:900px;
+    margin-top: 30px;
+
+}
+
+.lang-10 b {
+    margin-left: 20px;
+}
+
+.lang-10 b a {
+    text-decoration: none;
+    font-size: larger;
+}
+.footer{
+    margin-top: 90px;
+    margin-left: 500px;
+}
+.footer span{
+    justify-content: center;
+}
+.foot-search{
+    border: 1px solid black;
+    margin-left: 500px;
+    margin-right: 500px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.foot-search button{
+    padding: 5px 20px;
+    background-color: blue;
+}
+.foot-search span{
+ margin-top: 20px; 
+ margin-left:400px;
+}
+.foot-search svg{
+    margin-top: 10px;
+}
+.foot-Language{
+    margin-left: 620px;
+    margin-top: 10px;
+}
+.foot-Language button{
+    padding: 5px 10px;
+}
+.foot-Language button a{
+    font-size: larger;
+    color: blue;
+    background-color: azure;
+    text-decoration: none; 
+}
+.foot-Language button:hover{
+background-color: white;
+}
+.foot-line{
+    margin: 30px 20px;
+}
